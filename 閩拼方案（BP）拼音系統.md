@@ -1,6 +1,6 @@
 ## 聲母表
 
-<img width="900" alt="閩拼P1" src="https://github.com/user-attachments/assets/f73c185b-32e3-4310-ad99-67f2d900e995" />
+<img width=600px alt="閩拼P1" src="https://github.com/user-attachments/assets/f73c185b-32e3-4310-ad99-67f2d900e995" />
 
 ## 韻母表
 
